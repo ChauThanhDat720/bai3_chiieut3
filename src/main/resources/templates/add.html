@@ -1,0 +1,15 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thêm sách mới</title>
+  </head>
+  <body>
+    <h2>Thêm sách mới</h2>
+    <form th:action="@{/books/add}" th:object="${book}" method="post">
+      <p>Tiêu đề: <input type="text" th:field="*{title}" required /></p>
+      <p>Tác giả: <input type="text" th:field="*{author}" required /></p>
+      <button type="submit">Thêm</button>
+    </form>
+  </body>
+</html>

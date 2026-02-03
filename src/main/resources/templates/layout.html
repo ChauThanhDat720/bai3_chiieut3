@@ -1,0 +1,89 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head th:fragment="head">
+    <meta charset="UTF-8" />
+    <title>Quản lý sách</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      header {
+        background-color: #212529;
+        color: white;
+        padding: 15px 50px;
+        display: flex;
+        gap: 20px;
+      }
+      header a {
+        color: #ccc;
+        text-decoration: none;
+        font-size: 14px;
+      }
+      header a:hover {
+        color: white;
+      }
+      .container {
+        flex: 1;
+        padding: 40px 10%;
+      }
+      footer {
+        background-color: #f8f9fa;
+        border-top: 1px solid #dee2e6;
+        padding: 20px;
+        text-align: center;
+        color: #6c757d;
+        font-size: 12px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+      th,
+      td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+      th {
+        background-color: #f2f2f2;
+        color: #333;
+      }
+      .btn {
+        padding: 8px 15px;
+        border-radius: 4px;
+        text-decoration: none;
+        color: white;
+        font-size: 13px;
+      }
+      .btn-blue {
+        background-color: #0d6efd;
+        display: inline-block;
+        margin-bottom: 15px;
+      }
+      .btn-yellow {
+        background-color: #ffc107;
+        color: black;
+      }
+      .btn-red {
+        background-color: #dc3545;
+      }
+    </style>
+  </head>
+  <body>
+    <header th:fragment="header">
+      <a href="/books">Home</a>
+      <a href="/books">Books</a>
+      <a href="#">About</a>
+    </header>
+
+    <footer th:fragment="footer">
+      &copy; 2025 Phat trien ung dung voi J2EE
+    </footer>
+  </body>
+</html>
